@@ -1,0 +1,7 @@
+dataset,modelo,mejores_parametros,kfold_defecto,kfold_anidado_ajustado,holdout_defecto,holdout_ajustado,mejora_kfold
+Sintético,K-NN,"{'k': 21, 'metrica': 'euclidiana', 'pesos': 'uniforme'}",0.82,0.84,0.7778,0.8056,0.02
+Sintético,SVM,"{'C': 0.1, 'gamma': 'scale', 'kernel': 'rbf'}",0.8467,0.8433,0.8111,0.8111,-0.0034
+Sintético,MLP,"{'activation': 'tanh', 'alpha': 1, 'hidden_layer_sizes': (50,)}",0.8417,0.835,0.8,0.8167,-0.0067
+Wine,K-NN,"{'k': 5, 'metrica': 'manhattan', 'pesos': 'uniforme'}",0.9722,0.9833,0.9444,0.9815,0.0111
+Wine,SVM,"{'C': 1, 'gamma': 0.1, 'kernel': 'rbf'}",0.9778,0.9722,0.9815,0.9815,-0.0056
+Wine,MLP,"{'activation': 'relu', 'alpha': 0.0001, 'hidden_layer_sizes': (100,)}",0.9775,0.9889,1.0,1.0,0.0114

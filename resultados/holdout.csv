@@ -1,0 +1,13 @@
+dataset,modelo,accuracy,f1_macro,entrenar_ms,predecir_ms
+Sintético,Distancia Mínima,0.8111,0.8111,1.8634,0.6356
+Sintético,1-NN,0.7222,0.7211,1.4891,6.8428
+Sintético,K-NN (k=5),0.7778,0.7774,1.317,5.6035
+Sintético,Naïve Bayes,0.8167,0.8166,2.024,0.7541
+Sintético,SVM,0.8111,0.811,3.7757,1.5291
+Sintético,MLP,0.8,0.7997,112.8726,1.0876
+Wine,Distancia Mínima,0.9815,0.9811,1.4376,0.4924
+Wine,1-NN,0.963,0.9636,1.2992,1.3895
+Wine,K-NN (k=5),0.9444,0.9441,1.375,1.3323
+Wine,Naïve Bayes,1.0,1.0,1.9101,0.7241
+Wine,SVM,0.9815,0.9808,2.8679,0.8417
+Wine,MLP,1.0,1.0,47.5474,0.8864

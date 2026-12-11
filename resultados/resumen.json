@@ -1,0 +1,618 @@
+{
+  "datasets": {
+    "Sint\u00e9tico": {
+      "muestras": "600",
+      "rasgos": "4",
+      "clases": "3",
+      "conteo_por_clase": "{0: np.int64(194), 1: np.int64(204), 2: np.int64(202)}"
+    },
+    "Wine": {
+      "muestras": "178",
+      "rasgos": "13",
+      "clases": "3",
+      "conteo_por_clase": "{0: np.int64(59), 1: np.int64(71), 2: np.int64(48)}"
+    },
+    "ruido_sintetico": {
+      "etiquetas_volteadas": 30,
+      "outliers": 12
+    }
+  },
+  "wine_rango_escalas": {
+    "proline_max": 1680.0,
+    "hue_max": 1.71
+  },
+  "holdout": [
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "Distancia M\u00ednima",
+      "accuracy": 0.8111,
+      "f1_macro": 0.8111,
+      "entrenar_ms": 1.8634,
+      "predecir_ms": 0.6356
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "1-NN",
+      "accuracy": 0.7222,
+      "f1_macro": 0.7211,
+      "entrenar_ms": 1.4891,
+      "predecir_ms": 6.8428
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "K-NN (k=5)",
+      "accuracy": 0.7778,
+      "f1_macro": 0.7774,
+      "entrenar_ms": 1.317,
+      "predecir_ms": 5.6035
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "Na\u00efve Bayes",
+      "accuracy": 0.8167,
+      "f1_macro": 0.8166,
+      "entrenar_ms": 2.024,
+      "predecir_ms": 0.7541
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "SVM",
+      "accuracy": 0.8111,
+      "f1_macro": 0.811,
+      "entrenar_ms": 3.7757,
+      "predecir_ms": 1.5291
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "MLP",
+      "accuracy": 0.8,
+      "f1_macro": 0.7997,
+      "entrenar_ms": 112.8726,
+      "predecir_ms": 1.0876
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "Distancia M\u00ednima",
+      "accuracy": 0.9815,
+      "f1_macro": 0.9811,
+      "entrenar_ms": 1.4376,
+      "predecir_ms": 0.4924
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "1-NN",
+      "accuracy": 0.963,
+      "f1_macro": 0.9636,
+      "entrenar_ms": 1.2992,
+      "predecir_ms": 1.3895
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "K-NN (k=5)",
+      "accuracy": 0.9444,
+      "f1_macro": 0.9441,
+      "entrenar_ms": 1.375,
+      "predecir_ms": 1.3323
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "Na\u00efve Bayes",
+      "accuracy": 1.0,
+      "f1_macro": 1.0,
+      "entrenar_ms": 1.9101,
+      "predecir_ms": 0.7241
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "SVM",
+      "accuracy": 0.9815,
+      "f1_macro": 0.9808,
+      "entrenar_ms": 2.8679,
+      "predecir_ms": 0.8417
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "MLP",
+      "accuracy": 1.0,
+      "f1_macro": 1.0,
+      "entrenar_ms": 47.5474,
+      "predecir_ms": 0.8864
+    }
+  ],
+  "kfold": [
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "Distancia M\u00ednima",
+      "accuracy": 0.8367,
+      "acc_std": 0.0379,
+      "f1_macro": 0.8363,
+      "f1_std": 0.0383,
+      "entrenar_ms": 2.2127,
+      "predecir_ms": 2.9883
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "1-NN",
+      "accuracy": 0.7567,
+      "acc_std": 0.0533,
+      "f1_macro": 0.7557,
+      "f1_std": 0.0529,
+      "entrenar_ms": 2.0687,
+      "predecir_ms": 5.1475
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "K-NN (k=5)",
+      "accuracy": 0.82,
+      "acc_std": 0.0427,
+      "f1_macro": 0.8198,
+      "f1_std": 0.0427,
+      "entrenar_ms": 2.0149,
+      "predecir_ms": 5.1791
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "Na\u00efve Bayes",
+      "accuracy": 0.8433,
+      "acc_std": 0.0359,
+      "f1_macro": 0.8435,
+      "f1_std": 0.037,
+      "entrenar_ms": 2.9522,
+      "predecir_ms": 3.5207
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "SVM",
+      "accuracy": 0.8467,
+      "acc_std": 0.0452,
+      "f1_macro": 0.8468,
+      "f1_std": 0.0457,
+      "entrenar_ms": 8.4885,
+      "predecir_ms": 5.5799
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "MLP",
+      "accuracy": 0.8417,
+      "acc_std": 0.0449,
+      "f1_macro": 0.8414,
+      "f1_std": 0.0458,
+      "entrenar_ms": 134.7947,
+      "predecir_ms": 3.8749
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "Distancia M\u00ednima",
+      "accuracy": 0.9778,
+      "acc_std": 0.0369,
+      "f1_macro": 0.9781,
+      "f1_std": 0.0366,
+      "entrenar_ms": 2.1127,
+      "predecir_ms": 2.9215
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "1-NN",
+      "accuracy": 0.9552,
+      "acc_std": 0.0417,
+      "f1_macro": 0.9552,
+      "f1_std": 0.0419,
+      "entrenar_ms": 2.0303,
+      "predecir_ms": 3.3608
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "K-NN (k=5)",
+      "accuracy": 0.9722,
+      "acc_std": 0.0448,
+      "f1_macro": 0.9729,
+      "f1_std": 0.0435,
+      "entrenar_ms": 2.0693,
+      "predecir_ms": 3.3337
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "Na\u00efve Bayes",
+      "accuracy": 0.9778,
+      "acc_std": 0.0369,
+      "f1_macro": 0.9783,
+      "f1_std": 0.0359,
+      "entrenar_ms": 2.8304,
+      "predecir_ms": 3.2019
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "SVM",
+      "accuracy": 0.9778,
+      "acc_std": 0.0369,
+      "f1_macro": 0.9773,
+      "f1_std": 0.0369,
+      "entrenar_ms": 3.3211,
+      "predecir_ms": 3.4131
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "MLP",
+      "accuracy": 0.9775,
+      "acc_std": 0.0276,
+      "f1_macro": 0.9766,
+      "f1_std": 0.0287,
+      "entrenar_ms": 54.1592,
+      "predecir_ms": 3.3964
+    }
+  ],
+  "holdout_vs_kfold": [
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "Distancia M\u00ednima",
+      "accuracy_holdout": 0.8111,
+      "accuracy_kfold": 0.8367,
+      "acc_std": 0.0379,
+      "diferencia": -0.0256
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "1-NN",
+      "accuracy_holdout": 0.7222,
+      "accuracy_kfold": 0.7567,
+      "acc_std": 0.0533,
+      "diferencia": -0.0345
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "K-NN (k=5)",
+      "accuracy_holdout": 0.7778,
+      "accuracy_kfold": 0.82,
+      "acc_std": 0.0427,
+      "diferencia": -0.0422
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "Na\u00efve Bayes",
+      "accuracy_holdout": 0.8167,
+      "accuracy_kfold": 0.8433,
+      "acc_std": 0.0359,
+      "diferencia": -0.0266
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "SVM",
+      "accuracy_holdout": 0.8111,
+      "accuracy_kfold": 0.8467,
+      "acc_std": 0.0452,
+      "diferencia": -0.0356
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "MLP",
+      "accuracy_holdout": 0.8,
+      "accuracy_kfold": 0.8417,
+      "acc_std": 0.0449,
+      "diferencia": -0.0417
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "Distancia M\u00ednima",
+      "accuracy_holdout": 0.9815,
+      "accuracy_kfold": 0.9778,
+      "acc_std": 0.0369,
+      "diferencia": 0.0037
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "1-NN",
+      "accuracy_holdout": 0.963,
+      "accuracy_kfold": 0.9552,
+      "acc_std": 0.0417,
+      "diferencia": 0.0078
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "K-NN (k=5)",
+      "accuracy_holdout": 0.9444,
+      "accuracy_kfold": 0.9722,
+      "acc_std": 0.0448,
+      "diferencia": -0.0278
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "Na\u00efve Bayes",
+      "accuracy_holdout": 1.0,
+      "accuracy_kfold": 0.9778,
+      "acc_std": 0.0369,
+      "diferencia": 0.0222
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "SVM",
+      "accuracy_holdout": 0.9815,
+      "accuracy_kfold": 0.9778,
+      "acc_std": 0.0369,
+      "diferencia": 0.0037
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "MLP",
+      "accuracy_holdout": 1.0,
+      "accuracy_kfold": 0.9775,
+      "acc_std": 0.0276,
+      "diferencia": 0.0225
+    }
+  ],
+  "complejidad_pendientes": {
+    "Distancia M\u00ednima": {
+      "pendiente_entrenar": -0.12,
+      "pendiente_predecir": 0.07
+    },
+    "1-NN": {
+      "pendiente_entrenar": 0.11,
+      "pendiente_predecir": 0.95
+    },
+    "K-NN (k=5)": {
+      "pendiente_entrenar": 0.16,
+      "pendiente_predecir": 1.02
+    },
+    "Na\u00efve Bayes": {
+      "pendiente_entrenar": 0.19,
+      "pendiente_predecir": 0.07
+    },
+    "SVM": {
+      "pendiente_entrenar": 1.69,
+      "pendiente_predecir": 0.86
+    },
+    "MLP": {
+      "pendiente_entrenar": 0.96,
+      "pendiente_predecir": 0.11
+    }
+  },
+  "knn_mejor_cv10": [
+    {
+      "dataset": "Sint\u00e9tico",
+      "k": 15,
+      "pesos": "uniforme",
+      "metrica": "manhattan",
+      "accuracy": 0.8517
+    },
+    {
+      "dataset": "Wine",
+      "k": 11,
+      "pesos": "uniforme",
+      "metrica": "manhattan",
+      "accuracy": 0.9833
+    }
+  ],
+  "svm_mejor_cv10": [
+    {
+      "dataset": "Sint\u00e9tico",
+      "kernel": "linear",
+      "C": 10.0,
+      "gamma": "-",
+      "accuracy": 0.8517
+    },
+    {
+      "dataset": "Wine",
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": "0.01",
+      "accuracy": 0.9833
+    }
+  ],
+  "svm_por_kernel": {
+    "linear": {
+      "Sint\u00e9tico": 0.8517,
+      "Wine": 0.9833
+    },
+    "poly (grado 3)": {
+      "Sint\u00e9tico": 0.7983,
+      "Wine": 0.9722
+    },
+    "rbf": {
+      "Sint\u00e9tico": 0.85,
+      "Wine": 0.9833
+    }
+  },
+  "mlp_variantes": [
+    {
+      "dataset": "Sint\u00e9tico",
+      "variante": "Por defecto (100, relu, alpha=1e-4, 200 it)",
+      "accuracy": 0.8417,
+      "std": 0.0449,
+      "entrenar_ms": 137.4473
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "variante": "(50,)  relu",
+      "accuracy": 0.8417,
+      "std": 0.043,
+      "entrenar_ms": 107.2639
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "variante": "(10,)  relu",
+      "accuracy": 0.8483,
+      "std": 0.0456,
+      "entrenar_ms": 90.1922
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "variante": "(100, 50) relu",
+      "accuracy": 0.835,
+      "std": 0.0444,
+      "entrenar_ms": 251.1794
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "variante": "(100,) tanh",
+      "accuracy": 0.85,
+      "std": 0.0428,
+      "entrenar_ms": 146.7309
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "variante": "(100,) logistic",
+      "accuracy": 0.85,
+      "std": 0.0428,
+      "entrenar_ms": 183.9466
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "variante": "(100,) alpha=0.1 (m\u00e1s regularizaci\u00f3n)",
+      "accuracy": 0.8433,
+      "std": 0.0416,
+      "entrenar_ms": 122.5214
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "variante": "(100,) alpha=1",
+      "accuracy": 0.8467,
+      "std": 0.0379,
+      "entrenar_ms": 123.7615
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "variante": "(100,) 1000 it",
+      "accuracy": 0.835,
+      "std": 0.0474,
+      "entrenar_ms": 676.0205
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "variante": "(100,) early stopping",
+      "accuracy": 0.8167,
+      "std": 0.0394,
+      "entrenar_ms": 37.2563
+    },
+    {
+      "dataset": "Wine",
+      "variante": "Por defecto (100, relu, alpha=1e-4, 200 it)",
+      "accuracy": 0.9775,
+      "std": 0.0276,
+      "entrenar_ms": 51.4
+    },
+    {
+      "dataset": "Wine",
+      "variante": "(50,)  relu",
+      "accuracy": 0.9663,
+      "std": 0.0371,
+      "entrenar_ms": 43.1973
+    },
+    {
+      "dataset": "Wine",
+      "variante": "(10,)  relu",
+      "accuracy": 0.9552,
+      "std": 0.0599,
+      "entrenar_ms": 38.292
+    },
+    {
+      "dataset": "Wine",
+      "variante": "(100, 50) relu",
+      "accuracy": 0.9944,
+      "std": 0.0167,
+      "entrenar_ms": 66.1921
+    },
+    {
+      "dataset": "Wine",
+      "variante": "(100,) tanh",
+      "accuracy": 0.9833,
+      "std": 0.0255,
+      "entrenar_ms": 53.7954
+    },
+    {
+      "dataset": "Wine",
+      "variante": "(100,) logistic",
+      "accuracy": 0.9722,
+      "std": 0.0373,
+      "entrenar_ms": 65.2722
+    },
+    {
+      "dataset": "Wine",
+      "variante": "(100,) alpha=0.1 (m\u00e1s regularizaci\u00f3n)",
+      "accuracy": 0.9775,
+      "std": 0.0276,
+      "entrenar_ms": 51.0528
+    },
+    {
+      "dataset": "Wine",
+      "variante": "(100,) alpha=1",
+      "accuracy": 0.9775,
+      "std": 0.0276,
+      "entrenar_ms": 48.3792
+    },
+    {
+      "dataset": "Wine",
+      "variante": "(100,) 1000 it",
+      "accuracy": 0.9775,
+      "std": 0.0276,
+      "entrenar_ms": 67.5648
+    },
+    {
+      "dataset": "Wine",
+      "variante": "(100,) early stopping",
+      "accuracy": 0.8657,
+      "std": 0.0749,
+      "entrenar_ms": 21.6071
+    }
+  ],
+  "ajuste": [
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "K-NN",
+      "mejores_parametros": "{'k': 21, 'metrica': 'euclidiana', 'pesos': 'uniforme'}",
+      "kfold_defecto": 0.82,
+      "kfold_anidado_ajustado": 0.84,
+      "holdout_defecto": 0.7778,
+      "holdout_ajustado": 0.8056,
+      "mejora_kfold": 0.02
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "SVM",
+      "mejores_parametros": "{'C': 0.1, 'gamma': 'scale', 'kernel': 'rbf'}",
+      "kfold_defecto": 0.8467,
+      "kfold_anidado_ajustado": 0.8433,
+      "holdout_defecto": 0.8111,
+      "holdout_ajustado": 0.8111,
+      "mejora_kfold": -0.0034
+    },
+    {
+      "dataset": "Sint\u00e9tico",
+      "modelo": "MLP",
+      "mejores_parametros": "{'activation': 'tanh', 'alpha': 1, 'hidden_layer_sizes': (50,)}",
+      "kfold_defecto": 0.8417,
+      "kfold_anidado_ajustado": 0.835,
+      "holdout_defecto": 0.8,
+      "holdout_ajustado": 0.8167,
+      "mejora_kfold": -0.0067
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "K-NN",
+      "mejores_parametros": "{'k': 5, 'metrica': 'manhattan', 'pesos': 'uniforme'}",
+      "kfold_defecto": 0.9722,
+      "kfold_anidado_ajustado": 0.9833,
+      "holdout_defecto": 0.9444,
+      "holdout_ajustado": 0.9815,
+      "mejora_kfold": 0.0111
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "SVM",
+      "mejores_parametros": "{'C': 1, 'gamma': 0.1, 'kernel': 'rbf'}",
+      "kfold_defecto": 0.9778,
+      "kfold_anidado_ajustado": 0.9722,
+      "holdout_defecto": 0.9815,
+      "holdout_ajustado": 0.9815,
+      "mejora_kfold": -0.0056
+    },
+    {
+      "dataset": "Wine",
+      "modelo": "MLP",
+      "mejores_parametros": "{'activation': 'relu', 'alpha': 0.0001, 'hidden_layer_sizes': (100,)}",
+      "kfold_defecto": 0.9775,
+      "kfold_anidado_ajustado": 0.9889,
+      "holdout_defecto": 1.0,
+      "holdout_ajustado": 1.0,
+      "mejora_kfold": 0.0114
+    }
+  ]
+}
